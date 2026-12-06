@@ -1,0 +1,17 @@
+{
+  "name": "hola-mundo-devops-ci-cd",
+  "version": "1.0.0",
+  "description": "Aplicación web Hola Mundo para la práctica final de DevOps CI/CD.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {}
+}
