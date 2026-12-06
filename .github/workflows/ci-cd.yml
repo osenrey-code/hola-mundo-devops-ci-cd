@@ -58,9 +58,9 @@ jobs:
 
   deploy:
     name: Publicar aplicación en Render
-    needs: docker
+    needs: test
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
-      - name: Activar despliegue en producción
-        run: curl --fail --show-error --silent -X POST "${{ secrets.RENDER_DEPLOY_HOOK_URL }}"
+      - name: Confirmar integración de despliegue automático
+        run: echo "Render está configurado para desplegar automáticamente cada push a main."
