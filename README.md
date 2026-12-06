@@ -46,5 +46,5 @@ En Render se crea un servicio **Web Service** desde este repositorio, usando el 
 
 ## Enlaces de entrega
 
-- Repositorio público: completar después de crear el repositorio en GitHub.
-- Aplicación en producción: completar después del primer despliegue exitoso en Render.
+- Repositorio público: <https://github.com/osenrey-code/hola-mundo-devops-ci-cd>
+- Aplicación en producción: pendiente de crear el servicio en Render y configurar el secreto `RENDER_DEPLOY_HOOK_URL`.
